@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poornima V - SAP MM Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&family=Kristi&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Mobile Header -->
+    <div class="mobile-header">
+        <div class="mobile-toggle" onclick="document.querySelector('.sidebar').classList.toggle('active')">
+            <i class="fa fa-bars"></i>
+        </div>
+        <div class="mobile-logo">POORNIMA.V</div>
+        <div style="width: 20px;"></div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            POORNIMA.V
+        </div>
+
+        <ul class="nav-menu">
+            <li class="active"><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#about"><i class="fas fa-graduation-cap"></i> Education</a></li>
+            <li><a href="#skills"><i class="fas fa-cogs"></i> Skills</a></li>
+            <li><a href="#projects"><i class="fas fa-briefcase"></i> Projects</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+
+        <div>
+            <div style="text-align: center; margin-bottom: 15px;">
+                <button id="theme-toggle"
+                    style="background: none; border: 1px solid var(--border-color); color: var(--heading-color); padding: 8px 12px; border-radius: 20px; cursor: pointer; transition: 0.3s;">
+                    <i class="fas fa-moon"></i> <span
+                        style="font-size:12px; font-family:'Montserrat', sans-serif;">MODE</span>
+                </button>
+            </div>
+            <div class="social-icons">
+                <a href="https://linkedin.com/in/poorniviji30" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:poornivb30@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <!-- Copyright removed -->
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Home Section -->
+        <section id="home">
+            <div class="image-area">
+                <div class="image-frame">
+                    <img src="./Poornima.jpg" alt="Poornima V">
+                </div>
+            </div>
+
+            <div class="text-area">
+                <h1>SAP MM<br>Consultant</h1>
+                <div class="separator"></div>
+                <p>
+                    Seeking an entry-level role in SAP MM where I can apply strong analytical, documentation, and
+                    ERP skills to support data-driven operations while continuously learning and growing within
+                    the organization. Skilled in procurement, inventory management, and master data accuracy.
+                    <br><br>
+                    <strong>Multilingual:</strong> English, Japanese (N3, Pursuing N2).
+                </p>
+                <div class="signature">Poornima</div>
+                <br>
+                <a href="#contact"
+                    style="display:inline-block; padding: 12px 30px; background:var(--heading-color); color:var(--bg-color); text-decoration:none; font-family:'Montserrat', sans-serif; font-weight:700; letter-spacing:1px;">CONTACT
+                    ME</a>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="about">
+            <h2 class="section-title">Education</h2>
+
+            <div class="resume-block">
+                <div class="resume-title">Bachelor's Degree in Business Administration</div>
+                <div class="resume-subtitle">Dr MGR Educational and Research Institute</div>
+                <div class="resume-date">2021 – 2024</div>
+                <div class="resume-desc">
+                    First Class | 73.82%<br>
+                    Final Year Project: Strategic Business Analysis of Netflix.
+                </div>
+            </div>
+
+            <div class="resume-block">
+                <div class="resume-title">Higher Secondary Certificate (HSC)</div>
+                <div class="resume-subtitle">SHRI BS MOOTHA GIRLS SENIOR SECONDARY SCHOOL</div>
+                <div class="resume-date">2021</div>
+                <div class="resume-desc">
+                    Percentage: 75.4%
+                </div>
+            </div>
+
+            <div class="resume-block">
+                <div class="resume-title">Secondary School Leaving Certificate (SSLC)</div>
+                <div class="resume-subtitle">SHRI BS MOOTHA GIRLS SENIOR SECONDARY SCHOOL</div>
+                <div class="resume-date">2019</div>
+                <div class="resume-desc">
+                    Percentage: 65.2%
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 40px;">Certifications</h2>
+
+            <div class="resume-block">
+                <div class="resume-title">SAP S/4HANA Materials Management [MM]</div>
+                <div class="resume-subtitle">Professional Training | Greens Technology</div>
+                <div class="resume-date">2025</div>
+                <div class="resume-desc">
+                    Focused on procurement cycle, inventory control, invoice verification, and material planning using
+                    SAP S/4HANA.
+                </div>
+            </div>
+
+            <div class="resume-block">
+                <div class="resume-title">Japanese Language Proficiency Test [N3]</div>
+                <div class="resume-desc">
+                    Currently pursuing N2-level proficiency.
+                </div>
+            </div>
+
+            <div class="resume-block">
+                <div class="resume-title">BOSCH BRIDGE COURSE</div>
+                <div class="resume-date">July 31 - Aug 24, 2023</div>
+                <div class="resume-desc">
+                    Bosch’s Response to India’s Development and Growth through Employability Enhancement.
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-name"><i class="fas fa-database"></i> SAP Material & Vendor Master Data</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><i class="fas fa-check-double"></i> Data Accuracy & Validation</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><i class="fas fa-comments"></i> Japanese Business Communication</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><i class="fas fa-chart-pie"></i> Business & Market Analysis</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><i class="fas fa-boxes"></i> Inventory Management</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><i class="fas fa-clipboard-check"></i> Stock Monitoring & Control</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-card">
+                <div class="project-title"><i class="fas fa-laptop-code"></i> SAP S/4HANA MM Simulation</div>
+                <div class="resume-desc">
+                    Led a hands-on SAP S/4HANA MM project simulating the complete procurement lifecycle.
+                    <ul>
+                        <li style="margin-left:20px; margin-top:5px;">Simulated end-to-end procurement process using SAP
+                            MM.</li>
+                        <li style="margin-left:20px;">Created Vendor Masters, Purchase Requisitions (PR), and Purchase
+                            Orders (PO).</li>
+                        <li style="margin-left:20px;">Executed Goods Receipt (GR) and Invoice Verification.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title"><i class="fas fa-chart-line"></i> Strategic Business Analysis of Netflix
+                </div>
+                <div class="resume-date">March 2024</div>
+                <div class="resume-desc">
+                    Conducted a comprehensive SWOT analysis of Netflix as part of the BBA Final Year Project. Evaluated
+                    its global positioning, competitive threats, and growth opportunities in the digital entertainment
+                    industry.
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2 class="section-title">Reach Out</h2>
+            <div class="contact-info">
+                <div class="info-box">
+                    <h4>Phone</h4>
+                    <p>+91 7397228035</p>
+                </div>
+                <div class="info-box">
+                    <h4>Email</h4>
+                    <p><a href="mailto:poornivb30@gmail.com">poornivb30@gmail.com</a></p>
+                </div>
+                <div class="info-box">
+                    <h4>Location</h4>
+                    <p>Chennai, Tamil Nadu</p>
+                </div>
+                <div class="info-box">
+                    <h4>LinkedIn</h4>
+                    <p><a href="https://www.linkedin.com/in/poorniviji30"
+                            target="_blank">linkedin.com/in/poorniviji30</a></p>
+                </div>
+            </div>
+
+            <div class="resume-desc"
+                style="margin-top:20px; border-top: 1px solid #ddd; padding-top:20px; padding-bottom: 0px;">
+                <strong>Declaration:</strong> I hereby declare the above written particulars are true to the best of my
+                knowledge and belief.
+            </div>
+        </section>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
